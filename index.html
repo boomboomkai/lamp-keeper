@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="暴風雨夜的燈塔港口，小燈守迎戰鏽潮船長。橫向打王小遊戲，手機與電腦都能玩。">
+<meta name="theme-color" content="#02080e">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="assets/icon.png">
+<link rel="apple-touch-icon" href="assets/icon.png">
+<title>燈守與鏽潮</title>
+<style>
+@font-face{font-family:Heading;src:url("fonts/heading.woff2") format("woff2")}
+@font-face{font-family:Body;src:url("fonts/body.woff2") format("woff2")}
+*{box-sizing:border-box;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-touch-callout:none}
+body{margin:0;height:100vh;height:100dvh;display:grid;place-items:center;background:#02080e;overflow:hidden;color:#ffe6ab;font:24px Body,sans-serif}
+canvas{display:block;width:min(100vw,177.77778vh);width:min(100vw,177.77778dvh);height:auto;aspect-ratio:16/9}
+aside{display:none}
+@media(orientation:portrait) and (any-pointer:coarse){aside{display:block;position:fixed;top:14%;border-block:1px solid #bc9259;padding:12px 30px}}
+</style>
+</head>
+<body>
+<canvas id="game" width="1280" height="720" aria-label="燈守與鏽潮，按下輸入鍵開始守燈"></canvas>
+<aside>請把手機轉橫</aside>
+<script src="assets/meta.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
